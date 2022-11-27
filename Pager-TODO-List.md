@@ -2,7 +2,7 @@
 
 ## Monday
 
-* [ ] Finish 'My Shelf'
+* [x] Finish 'My Shelf'
   * [ ] Display a collection of owned books
   * [ ] Create an 'add book' button with a simple PUT call to database (hard-coded entries)
   * [ ] Begin defining components for re-usability on other pages
