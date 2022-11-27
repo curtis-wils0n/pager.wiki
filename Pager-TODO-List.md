@@ -7,3 +7,4 @@
   * [ ] Create an 'add book' button with a simple PUT call to database (hard-coded entries)
   * [ ] Begin defining components for re-usability on other pages
   * [ ] Add search bar to top of shelf for easy title search
+* [ ] Add 'My Shelf' section to Home Page
