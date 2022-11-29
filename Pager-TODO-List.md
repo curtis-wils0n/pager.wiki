@@ -13,9 +13,16 @@
 ## Tuesday
 
 * [ ] Finish 'My Reviews'
-  * [ ] Display reviewed books for given user
-  * [ ] Create 'review' button
+  * [x] Display reviewed books for all users
+  * [ ] Create 'review' form
 * [ ] Add 'My Reviews' section to Home Page
 * [ ] Add 'Recent Reviews' section to Home Page
   * [ ] Create 'created_at' value for reviews so they can be sorted by recency
 * [ ] Create PUT-call to API to create new reviews
+
+## Wednesday
+* [ ] Finish 'My Lists'
+* [ ] Rework Form layout with Grid components
+* [ ] Prevent Default from Form submission
+* [ ] Helper functions for Forms
+* [ ] Helper functions for DB
