@@ -12,13 +12,13 @@
 
 ## Tuesday
 
-* [ ] Finish 'My Reviews'
+* [x] Finish 'My Reviews'
   * [x] Display reviewed books for all users
-  * [ ] Create 'review' form
+  * [x] Create 'review' form
 * [ ] Add 'My Reviews' section to Home Page
 * [ ] Add 'Recent Reviews' section to Home Page
   * [ ] Create 'created_at' value for reviews so they can be sorted by recency
-* [ ] Create PUT-call to API to create new reviews
+* [x] Create PUT-call to API to create new reviews
 
 ## Wednesday
 * [ ] Finish 'My Lists'
