@@ -23,6 +23,8 @@
 
 ## Wednesday
 * [ ] Finish 'My Lists'
+  * [ ] Display all lists
+  * [ ] Create 'list' form
 * [ ] Rework Form layout with Grid components
 * [ ] Prevent Default from Form submission
 * [ ] Helper functions for Forms
