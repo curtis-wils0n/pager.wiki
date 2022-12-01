@@ -38,6 +38,7 @@
 * [ ] Finish 'Add list' Form 
   * [ ] User can click 'Add Book' button to display ALL books from db
   * [ ] User can click on book (or button under book) to add it to their list
+* [ ] Replace hardcoded Genre values in useAPIData to DB call
 
 ## Friday (LAST MENTOR DAY)
 * [ ] implement user login functionality 
