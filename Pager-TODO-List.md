@@ -35,7 +35,7 @@
 * [ ] Finish 'Add Review' Form 
   * [ ] User can select and save star rating 
   * [ ] User can select and save recommended option
-*[ ] Finish 'Add list' Form 
+* [ ] Finish 'Add list' Form 
   * [ ] User can click 'Add Book' button to display ALL books from db
   * [ ] User can click on book (or button under book) to add it to their list
 
