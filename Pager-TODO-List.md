@@ -33,7 +33,7 @@
 ## Thursday
 * [ ] Finish Forms 
 * [ ] Finish 'Add Review' Form 
-  * [ ] User can select and save star rating 
+  * [x] User can select and save star rating 
   * [ ] User can select and save recommended option
 * [ ] Finish 'Add list' Form 
   * [ ] User can click 'Add Book' button to display ALL books from db
