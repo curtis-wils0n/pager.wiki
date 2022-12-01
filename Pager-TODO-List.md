@@ -22,7 +22,7 @@
 * [x] Create hooks to use for the Form.jsx files
 
 ## Wednesday
-* [ ] Finish 'My Lists'
+* [x] Finish 'My Lists'
   * [x] Display all lists
   * [x] Create 'list' form
 * [ ] Rework Form layout with Grid components
