@@ -25,7 +25,7 @@
 * [x] Finish 'My Lists'
   * [x] Display all lists
   * [x] Create 'list' form
-* [ ] Rework Form layout with Grid components
+* [x] Rework Form layout with Grid components
 * [ ] Prevent Default from Form submission
 * [x] Helper functions for Forms
 * [ ] Helper functions for DB
