@@ -38,4 +38,6 @@
 * [ ] Replace hardcoded Genre values in useAPIData to DB call
 
 ## Friday (LAST MENTOR DAY)
-* [ ] implement user login functionality 
+* [ ] implement user login functionality
+* [ ] Create splashpage
+* [ ] Book cover hover
