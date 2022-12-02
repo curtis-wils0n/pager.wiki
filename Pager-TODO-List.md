@@ -41,3 +41,4 @@
 * [ ] implement user login functionality
 * [ ] Create splashpage
 * [ ] Book cover hover
+* [ ] Sorting of books on shelf (by author, title, date, etc.)
